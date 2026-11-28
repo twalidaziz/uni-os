@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: uni-os-services
+  modulith:
+    runtime:
+      flyway-enabled: true
